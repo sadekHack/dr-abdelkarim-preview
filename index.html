@@ -831,6 +831,47 @@ form.leaving .form-body{opacity:0;transform:translateY(-8px)}
 @media (hover:hover) and (pointer:fine){.ok-edit:hover{color:var(--navy)}}
 
 .page[hidden]{display:none}
+
+/* article contents + articles filters on tablet/phone: the same sticky pill bar as the service menu */
+.home-feat .feat{margin-bottom:0}
+.filters[hidden],.filters label[hidden]{display:none}
+@media (max-width:1100px){
+  .toc,.filters{position:sticky;top:80px;z-index:20;background:#fff;border:1px solid var(--line);border-radius:999px;box-shadow:var(--sh);padding:8px}
+  .toc b{display:none}
+  .toc ol,.filters{flex-direction:row;flex-wrap:nowrap;gap:4px;overflow-x:auto;scrollbar-width:none;margin-inline:0}
+  .toc ol{padding:0}
+  .toc ol::-webkit-scrollbar,.filters::-webkit-scrollbar{display:none}
+  .toc li,.filters label{flex:none}
+  .toc a,.filters label{border:0;border-radius:999px;background:none;white-space:nowrap;min-height:44px;align-items:center;font-weight:500;font-size:14px}
+  .toc a{padding:4px 16px 4px 8px}
+  .site[dir=rtl] .toc a{padding:4px 8px 4px 16px}
+  .filters label{padding:4px 16px}
+  .toc a::before{width:32px;height:32px;border-radius:8px;display:grid;place-items:center;background:var(--ivory);padding:0;flex:none}
+  .toc a.on,.f-all:checked~.filters .l-all,.f-face:checked~.filters .l-face,.f-body:checked~.filters .l-body,.f-med:checked~.filters .l-med,.f-rec:checked~.filters .l-rec,.f-news:checked~.filters .l-news{background:var(--navy);color:#fff;border-color:transparent}
+  .toc a.on::before{background:rgba(255,255,255,.1);color:var(--gold2)}
+  .art-layout h2[id]{scroll-margin-top:156px}
+  /* the page CTA follows right after the article here, so the side card would repeat it */
+  .aside-cta{display:none}
+}
+
+/* articles page: featured article, the question card, then the other articles (card moves to the end when a filter hides the featured one) */
+.sec-list .wrap{display:flex;flex-direction:column}
+.list-cta{margin:40px 0 64px}
+/* the hidden filter radios sit in the flow right above the bar (an absolute item in a flex column would jump to its top) */
+.sec-list .f-in{position:static;display:block;width:0;height:0;margin:0;padding:0;border:0;appearance:none;-webkit-appearance:none}
+.f-face:checked~.feat-wrap,.f-body:checked~.feat-wrap,.f-rec:checked~.feat-wrap,.f-news:checked~.feat-wrap{display:block}
+@media (max-width:720px){
+  .list-cta{margin:16px 0 40px}
+}
+
+/* very narrow phones (e.g. folded screens around 280px) */
+@media (max-width:340px){
+  .cta-band{padding:32px 20px}
+  .cta-band .acts .btn{white-space:normal;text-align:center;line-height:1.4}
+}
+@media (max-width:300px){
+  .hdr-act .btn-sm{display:none}
+}
 </style>
 </head>
 <body>
@@ -924,17 +965,17 @@ form.leaving .form-body{opacity:0;transform:translateY(-8px)}
 <path class="draw" d="M80 820V330a220 220 0 0 1 440 0v490" stroke="#C9A35E" opacity=".6"/>
 <path class="draw" d="M130 820V340a170 170 0 0 1 340 0v480" stroke="rgba(255,255,255,.16)"/>
 <path class="draw" d="M180 820V350a120 120 0 0 1 240 0v470" stroke="rgba(255,255,255,.16)" opacity=".7"/>
-<path class="draw" d="M30 820V320a270 270 0 0 1 540 0v500" stroke="rgba(255,255,255,.16)" opacity=".5"/></g></svg><img data-img="ic-skin-gold.png" alt="" width="192" height="192" loading="lazy"><span class="cat">الطب التجميلي</span></div><div class="post-body"><h3>البوتوكس والفيلر: ما الفرق وكيف يختار الطبيب الإجراء؟</h3><p>كلاهما يُعطى بالحقن، لكن لكل منهما طريقة عمل واستخدامات مختلفة. إليك الفرق، ومتى يُفضَّل كل منهما، ومتى يجمع الطبيب بينهما.</p><div class="post-meta"><span>قراءة 5 دقائق</span></div></div></div></a></article><article class="post rise" data-c="face" style="--d:1"><a class="card-link" href="https://dr-abdelkarim.com/%d9%85%d8%a7-%d9%87%d9%88-%d8%a7%d9%84%d9%87%d8%af%d9%81-%d9%85%d9%86-%d8%a7%d9%84%d8%ae%d8%b6%d9%88%d8%b9-%d9%84%d9%84%d8%b9%d9%85%d9%84%d9%8a%d8%a7%d8%aa-%d9%88%d8%a7%d9%84%d8%a5%d8%ac%d8%b1%d8%a7/" target="_blank" rel="noopener"><div class="card">
-<div class="cover c-ivory"><svg class="arcs" viewBox="0 0 800 450" fill="none" aria-hidden="true" preserveAspectRatio="xMidYMid slice"><g stroke-width="1">
-<path class="draw" d="M80 820V330a220 220 0 0 1 440 0v490" stroke="#C9A35E" opacity=".6"/>
-<path class="draw" d="M130 820V340a170 170 0 0 1 340 0v480" stroke="rgba(11,46,85,.12)"/>
-<path class="draw" d="M180 820V350a120 120 0 0 1 240 0v470" stroke="rgba(11,46,85,.12)" opacity=".7"/>
-<path class="draw" d="M30 820V320a270 270 0 0 1 540 0v500" stroke="rgba(11,46,85,.12)" opacity=".5"/></g></svg><img data-img="ic-face-navy.png" alt="" width="192" height="192" loading="lazy"><span class="cat">تجميل الوجه</span></div><div class="post-body"><h3>ما الهدف من الخضوع للعمليات والإجراءات التجميلية بالوجه؟</h3><p>أن تبدو أصغر وأكثر جاذبية، دون أن يلاحظ الآخرون أنك خضعت لإجراء تجميلي.</p><div class="post-meta"><span>12 ديسمبر 2022</span></div></div></div></a></article><article class="post rise" data-c="news" style="--d:2"><a class="card-link" href="https://dr-abdelkarim.com/%d8%af-%d8%b9%d8%a8%d8%af%d8%a7%d9%84%d9%83%d8%b1%d9%8a%d9%85-%d8%ae%d8%b6%d9%8a%d8%b1-%d8%b6%d9%8a%d9%81-%d8%a8%d8%b1%d9%86%d8%a7%d9%85%d8%ac-%d8%ac%d9%85%d8%a7%d9%84-%d8%b9%d9%84%d9%89-%d8%ac%d8%af/" target="_blank" rel="noopener"><div class="card">
+<path class="draw" d="M30 820V320a270 270 0 0 1 540 0v500" stroke="rgba(255,255,255,.16)" opacity=".5"/></g></svg><img data-img="ic-skin-gold.png" alt="" width="192" height="192" loading="lazy"><span class="cat">الطب التجميلي</span></div><div class="post-body"><h3>البوتوكس والفيلر: ما الفرق وكيف يختار الطبيب الإجراء؟</h3><p>كلاهما يُعطى بالحقن، لكن لكل منهما طريقة عمل واستخدامات مختلفة. إليك الفرق، ومتى يُفضَّل كل منهما، ومتى يجمع الطبيب بينهما.</p><div class="post-meta"><span>قراءة 5 دقائق</span></div></div></div></a></article><article class="post rise" data-c="face" style="--d:1"><a class="card-link" href="#article"><div class="card">
 <div class="cover"><svg class="arcs" viewBox="0 0 800 450" fill="none" aria-hidden="true" preserveAspectRatio="xMidYMid slice"><g stroke-width="1">
 <path class="draw" d="M80 820V330a220 220 0 0 1 440 0v490" stroke="#C9A35E" opacity=".6"/>
 <path class="draw" d="M130 820V340a170 170 0 0 1 340 0v480" stroke="rgba(255,255,255,.16)"/>
 <path class="draw" d="M180 820V350a120 120 0 0 1 240 0v470" stroke="rgba(255,255,255,.16)" opacity=".7"/>
-<path class="draw" d="M30 820V320a270 270 0 0 1 540 0v500" stroke="rgba(255,255,255,.16)" opacity=".5"/></g></svg><img data-img="mark-white.png" alt="" width="181" height="180" loading="lazy"><span class="cat">أخبار</span></div><div class="post-body"><h3>د. عبدالكريم خضير ضيف برنامج «جمال» على جدة إف إم</h3><p>حديث إذاعي عن أحدث تقنيات تجميل الوجه، وإجابات عن أسئلة شائعة في الطب والجراحة التجميلية.</p><div class="post-meta"><span>12 ديسمبر 2022</span></div></div></div></a></article></div>
+<path class="draw" d="M30 820V320a270 270 0 0 1 540 0v500" stroke="rgba(255,255,255,.16)" opacity=".5"/></g></svg><img data-img="ic-face-gold.png" alt="" width="192" height="192" loading="lazy"><span class="cat">تجميل الوجه</span></div><div class="post-body"><h3>جراحات تجميل الوجه: ما الخيارات ومتى تناسبك؟</h3><p>نظرة على شد الوجه والرقبة وتجميل الجفون والأنف، وما الذي يحدد الإجراء المناسب لكل حالة.</p><div class="post-meta"><span>قراءة 6 دقائق</span></div></div></div></a></article><article class="post rise" data-c="body" style="--d:2"><a class="card-link" href="#article"><div class="card">
+<div class="cover c-ivory"><svg class="arcs" viewBox="0 0 800 450" fill="none" aria-hidden="true" preserveAspectRatio="xMidYMid slice"><g stroke-width="1">
+<path class="draw" d="M80 820V330a220 220 0 0 1 440 0v490" stroke="#C9A35E" opacity=".6"/>
+<path class="draw" d="M130 820V340a170 170 0 0 1 340 0v480" stroke="rgba(11,46,85,.12)"/>
+<path class="draw" d="M180 820V350a120 120 0 0 1 240 0v470" stroke="rgba(11,46,85,.12)" opacity=".7"/>
+<path class="draw" d="M30 820V320a270 270 0 0 1 540 0v500" stroke="rgba(11,46,85,.12)" opacity=".5"/></g></svg><img data-img="ic-body-navy.png" alt="" width="192" height="192" loading="lazy"><span class="cat">نحت القوام</span></div><div class="post-body"><h3>شفط الدهون ونحت القوام: ما الفرق بينهما؟</h3><p>الفرق بين إزالة الدهون الموضعية وإعادة تشكيل القوام، ومن المرشح المناسب لكل منهما.</p><div class="post-meta"><span>قراءة 4 دقائق</span></div></div></div></a></article></div>
 </div></section>
 <section class="cta-sec"><div class="wrap"><div class="cta-band" data-moment>
 <svg class="deco" viewBox="0 0 600 800" fill="none" aria-hidden="true" preserveAspectRatio="xMidYMid slice"><g stroke-width="1">
@@ -1287,28 +1328,13 @@ form.leaving .form-body{opacity:0;transform:translateY(-8px)}
 <p class="lead">معلومات واضحة تساعدك على فهم الخيارات قبل الاستشارة.</p>
 </div></section>
 <section class="sec sec-list"><div class="wrap"><h2 class="vh">كل المقالات</h2>
-<input class="f-in f-all" type="radio" name="articles-f" id="articles-f-all" checked><input class="f-in f-face" type="radio" name="articles-f" id="articles-f-face"><input class="f-in f-med" type="radio" name="articles-f" id="articles-f-med"><input class="f-in f-news" type="radio" name="articles-f" id="articles-f-news">
-<div class="filters" role="group" aria-label="تصفية حسب التصنيف"><label class="l-all" for="articles-f-all">الكل</label><label class="l-face" for="articles-f-face">تجميل الوجه</label><label class="l-med" for="articles-f-med">الطب التجميلي</label><label class="l-news" for="articles-f-news">أخبار</label></div>
 <div class="feat-wrap" data-c="med"><a class="card-link" href="#article"><div class="card feat"><div class="cover"><svg class="arcs" viewBox="0 0 800 450" fill="none" aria-hidden="true" preserveAspectRatio="xMidYMid slice"><g stroke-width="1">
 <path class="draw" d="M80 820V330a220 220 0 0 1 440 0v490" stroke="#C9A35E" opacity=".6"/>
 <path class="draw" d="M130 820V340a170 170 0 0 1 340 0v480" stroke="rgba(255,255,255,.16)"/>
 <path class="draw" d="M180 820V350a120 120 0 0 1 240 0v470" stroke="rgba(255,255,255,.16)" opacity=".7"/>
 <path class="draw" d="M30 820V320a270 270 0 0 1 540 0v500" stroke="rgba(255,255,255,.16)" opacity=".5"/></g></svg><img data-img="ic-skin-gold.png" alt="" width="192" height="192" loading="lazy"><span class="cat">الطب التجميلي</span></div>
 <div class="post-body"><span class="badge">مقال مميز</span><h3>البوتوكس والفيلر: ما الفرق وكيف يختار الطبيب الإجراء؟</h3><p>كلاهما يُعطى بالحقن، لكن لكل منهما طريقة عمل واستخدامات مختلفة. إليك الفرق، ومتى يُفضَّل كل منهما، ومتى يجمع الطبيب بينهما.</p><div class="post-meta"><span>قراءة 5 دقائق</span></div><span class="more">اقرأ المقال <svg class="flip" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div></div></a></div>
-<div class="posts two" id="articles-list"><article class="post rise" data-c="face" style="--d:0"><a class="card-link" href="https://dr-abdelkarim.com/%d9%85%d8%a7-%d9%87%d9%88-%d8%a7%d9%84%d9%87%d8%af%d9%81-%d9%85%d9%86-%d8%a7%d9%84%d8%ae%d8%b6%d9%88%d8%b9-%d9%84%d9%84%d8%b9%d9%85%d9%84%d9%8a%d8%a7%d8%aa-%d9%88%d8%a7%d9%84%d8%a5%d8%ac%d8%b1%d8%a7/" target="_blank" rel="noopener"><div class="card">
-<div class="cover c-ivory"><svg class="arcs" viewBox="0 0 800 450" fill="none" aria-hidden="true" preserveAspectRatio="xMidYMid slice"><g stroke-width="1">
-<path class="draw" d="M80 820V330a220 220 0 0 1 440 0v490" stroke="#C9A35E" opacity=".6"/>
-<path class="draw" d="M130 820V340a170 170 0 0 1 340 0v480" stroke="rgba(11,46,85,.12)"/>
-<path class="draw" d="M180 820V350a120 120 0 0 1 240 0v470" stroke="rgba(11,46,85,.12)" opacity=".7"/>
-<path class="draw" d="M30 820V320a270 270 0 0 1 540 0v500" stroke="rgba(11,46,85,.12)" opacity=".5"/></g></svg><img data-img="ic-face-navy.png" alt="" width="192" height="192" loading="lazy"><span class="cat">تجميل الوجه</span></div><div class="post-body"><h3>ما الهدف من الخضوع للعمليات والإجراءات التجميلية بالوجه؟</h3><p>أن تبدو أصغر وأكثر جاذبية، دون أن يلاحظ الآخرون أنك خضعت لإجراء تجميلي.</p><div class="post-meta"><span>12 ديسمبر 2022</span></div></div></div></a></article><article class="post rise" data-c="news" style="--d:1"><a class="card-link" href="https://dr-abdelkarim.com/%d8%af-%d8%b9%d8%a8%d8%af%d8%a7%d9%84%d9%83%d8%b1%d9%8a%d9%85-%d8%ae%d8%b6%d9%8a%d8%b1-%d8%b6%d9%8a%d9%81-%d8%a8%d8%b1%d9%86%d8%a7%d9%85%d8%ac-%d8%ac%d9%85%d8%a7%d9%84-%d8%b9%d9%84%d9%89-%d8%ac%d8%af/" target="_blank" rel="noopener"><div class="card">
-<div class="cover"><svg class="arcs" viewBox="0 0 800 450" fill="none" aria-hidden="true" preserveAspectRatio="xMidYMid slice"><g stroke-width="1">
-<path class="draw" d="M80 820V330a220 220 0 0 1 440 0v490" stroke="#C9A35E" opacity=".6"/>
-<path class="draw" d="M130 820V340a170 170 0 0 1 340 0v480" stroke="rgba(255,255,255,.16)"/>
-<path class="draw" d="M180 820V350a120 120 0 0 1 240 0v470" stroke="rgba(255,255,255,.16)" opacity=".7"/>
-<path class="draw" d="M30 820V320a270 270 0 0 1 540 0v500" stroke="rgba(255,255,255,.16)" opacity=".5"/></g></svg><img data-img="mark-white.png" alt="" width="181" height="180" loading="lazy"><span class="cat">أخبار</span></div><div class="post-body"><h3>د. عبدالكريم خضير ضيف برنامج «جمال» على جدة إف إم</h3><p>حديث إذاعي عن أحدث تقنيات تجميل الوجه، وإجابات عن أسئلة شائعة في الطب والجراحة التجميلية.</p><div class="post-meta"><span>12 ديسمبر 2022</span></div></div></div></a></article></div>
-<button type="button" class="btn btn-line posts-more" aria-controls="articles-list">عرض المزيد <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
-</div></section>
-<section class="cta-sec"><div class="wrap"><div class="cta-band" data-moment>
+<div class="cta-band list-cta" data-moment>
 <svg class="deco" viewBox="0 0 600 800" fill="none" aria-hidden="true" preserveAspectRatio="xMidYMid slice"><g stroke-width="1">
 <path class="draw" d="M80 820V330a220 220 0 0 1 440 0v490" stroke="#C9A35E" opacity=".55"/>
 <path class="draw" d="M130 820V340a170 170 0 0 1 340 0v480" stroke="rgba(255,255,255,.18)"/>
@@ -1317,7 +1343,27 @@ form.leaving .form-body{opacity:0;transform:translateY(-8px)}
 <div><span class="eyebrow">الخطوة الأولى</span><h2 class="h2">لديك سؤال عن حالتك؟</h2><p>المقالات للتثقيف العام. للإجابة عن حالتك تحديدًا، احجز استشارة مع الدكتور عبد الكريم خضير.</p></div>
 <div class="acts"><a class="btn btn-gold btn-lg" href="#contact-book">احجز استشارة <svg class="flip" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
 <a class="btn btn-ghost btn-wa" href="https://wa.me/966535959578" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path fill="currentColor" stroke="none" d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.1-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.5-2.4-1.5-.9-.8-1.5-1.7-1.6-2-.2-.3 0-.5.1-.6l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 2 3.1 4.9 4.3.7.3 1.2.5 1.7.6.7.2 1.3.2 1.8.1.6-.1 1.7-.7 1.9-1.4.2-.7.2-1.2.2-1.4-.1-.1-.3-.2-.6-.3zM12 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4A9.8 9.8 0 1 1 12 21.8zm8.4-18.2A11.8 11.8 0 0 0 1.7 17.9L0 24l6.3-1.7a11.8 11.8 0 0 0 5.7 1.4c6.5 0 11.8-5.3 11.8-11.8 0-3.2-1.2-6.1-3.4-8.3z"/></svg> واتساب المنسقة الطبية</a></div>
-</div></div></section>
+</div>
+<input class="f-in f-all" type="radio" name="articles-f" id="articles-f-all" checked><input class="f-in f-face" type="radio" name="articles-f" id="articles-f-face"><input class="f-in f-body" type="radio" name="articles-f" id="articles-f-body"><input class="f-in f-med" type="radio" name="articles-f" id="articles-f-med"><input class="f-in f-rec" type="radio" name="articles-f" id="articles-f-rec"><input class="f-in f-news" type="radio" name="articles-f" id="articles-f-news">
+<div class="filters" role="group" aria-label="تصفية حسب التصنيف"><label class="l-all" for="articles-f-all">الكل</label><label class="l-face" for="articles-f-face">تجميل الوجه</label><label class="l-body" for="articles-f-body">نحت القوام</label><label class="l-med" for="articles-f-med">الطب التجميلي</label><label class="l-rec" for="articles-f-rec">الترميم</label><label class="l-news" for="articles-f-news">أخبار</label></div>
+<div class="posts" id="articles-list"><article class="post rise" data-c="face" style="--d:0"><a class="card-link" href="#article"><div class="card">
+<div class="cover"><svg class="arcs" viewBox="0 0 800 450" fill="none" aria-hidden="true" preserveAspectRatio="xMidYMid slice"><g stroke-width="1">
+<path class="draw" d="M80 820V330a220 220 0 0 1 440 0v490" stroke="#C9A35E" opacity=".6"/>
+<path class="draw" d="M130 820V340a170 170 0 0 1 340 0v480" stroke="rgba(255,255,255,.16)"/>
+<path class="draw" d="M180 820V350a120 120 0 0 1 240 0v470" stroke="rgba(255,255,255,.16)" opacity=".7"/>
+<path class="draw" d="M30 820V320a270 270 0 0 1 540 0v500" stroke="rgba(255,255,255,.16)" opacity=".5"/></g></svg><img data-img="ic-face-gold.png" alt="" width="192" height="192" loading="lazy"><span class="cat">تجميل الوجه</span></div><div class="post-body"><h3>جراحات تجميل الوجه: ما الخيارات ومتى تناسبك؟</h3><p>نظرة على شد الوجه والرقبة وتجميل الجفون والأنف، وما الذي يحدد الإجراء المناسب لكل حالة.</p><div class="post-meta"><span>قراءة 6 دقائق</span></div></div></div></a></article><article class="post rise" data-c="body" style="--d:1"><a class="card-link" href="#article"><div class="card">
+<div class="cover c-ivory"><svg class="arcs" viewBox="0 0 800 450" fill="none" aria-hidden="true" preserveAspectRatio="xMidYMid slice"><g stroke-width="1">
+<path class="draw" d="M80 820V330a220 220 0 0 1 440 0v490" stroke="#C9A35E" opacity=".6"/>
+<path class="draw" d="M130 820V340a170 170 0 0 1 340 0v480" stroke="rgba(11,46,85,.12)"/>
+<path class="draw" d="M180 820V350a120 120 0 0 1 240 0v470" stroke="rgba(11,46,85,.12)" opacity=".7"/>
+<path class="draw" d="M30 820V320a270 270 0 0 1 540 0v500" stroke="rgba(11,46,85,.12)" opacity=".5"/></g></svg><img data-img="ic-body-navy.png" alt="" width="192" height="192" loading="lazy"><span class="cat">نحت القوام</span></div><div class="post-body"><h3>شفط الدهون ونحت القوام: ما الفرق بينهما؟</h3><p>الفرق بين إزالة الدهون الموضعية وإعادة تشكيل القوام، ومن المرشح المناسب لكل منهما.</p><div class="post-meta"><span>قراءة 4 دقائق</span></div></div></div></a></article><article class="post rise" data-c="rec" style="--d:2"><a class="card-link" href="#article"><div class="card">
+<div class="cover c-tint"><svg class="arcs" viewBox="0 0 800 450" fill="none" aria-hidden="true" preserveAspectRatio="xMidYMid slice"><g stroke-width="1">
+<path class="draw" d="M80 820V330a220 220 0 0 1 440 0v490" stroke="#C9A35E" opacity=".6"/>
+<path class="draw" d="M130 820V340a170 170 0 0 1 340 0v480" stroke="rgba(11,46,85,.12)"/>
+<path class="draw" d="M180 820V350a120 120 0 0 1 240 0v470" stroke="rgba(11,46,85,.12)" opacity=".7"/>
+<path class="draw" d="M30 820V320a270 270 0 0 1 540 0v500" stroke="rgba(11,46,85,.12)" opacity=".5"/></g></svg><img data-img="ic-hand-navy.png" alt="" width="192" height="192" loading="lazy"><span class="cat">الترميم</span></div><div class="post-body"><h3>جراحات الترميم: ما دورها في تحسين الوظيفة والمظهر؟</h3><p>كيف تعيد جراحات اليد والحروق والجلد الحركة أولًا، ثم تحسّن المظهر.</p><div class="post-meta"><span>قراءة 5 دقائق</span></div></div></div></a></article></div>
+<button type="button" class="btn btn-line posts-more" aria-controls="articles-list">عرض المزيد <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+</div></section>
 </main>
 <footer class="ftr"><div class="wrap">
 <div class="ftr-grid">
@@ -1402,17 +1448,22 @@ form.leaving .form-body{opacity:0;transform:translateY(-8px)}
 <a class="btn btn-gold" href="#contact-book">احجز استشارة</a></div></aside>
 </div></section>
 <section class="sec sec-ivory"><div class="wrap"><div class="split-head"><h2 class="h2">مقالات ذات صلة</h2><a class="more" href="#articles">كل المقالات <svg class="flip" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
-<div class="posts two rail"><article class="post rise" data-c="face" style="--d:0"><a class="card-link" href="https://dr-abdelkarim.com/%d9%85%d8%a7-%d9%87%d9%88-%d8%a7%d9%84%d9%87%d8%af%d9%81-%d9%85%d9%86-%d8%a7%d9%84%d8%ae%d8%b6%d9%88%d8%b9-%d9%84%d9%84%d8%b9%d9%85%d9%84%d9%8a%d8%a7%d8%aa-%d9%88%d8%a7%d9%84%d8%a5%d8%ac%d8%b1%d8%a7/" target="_blank" rel="noopener"><div class="card">
-<div class="cover c-ivory"><svg class="arcs" viewBox="0 0 800 450" fill="none" aria-hidden="true" preserveAspectRatio="xMidYMid slice"><g stroke-width="1">
-<path class="draw" d="M80 820V330a220 220 0 0 1 440 0v490" stroke="#C9A35E" opacity=".6"/>
-<path class="draw" d="M130 820V340a170 170 0 0 1 340 0v480" stroke="rgba(11,46,85,.12)"/>
-<path class="draw" d="M180 820V350a120 120 0 0 1 240 0v470" stroke="rgba(11,46,85,.12)" opacity=".7"/>
-<path class="draw" d="M30 820V320a270 270 0 0 1 540 0v500" stroke="rgba(11,46,85,.12)" opacity=".5"/></g></svg><img data-img="ic-face-navy.png" alt="" width="192" height="192" loading="lazy"><span class="cat">تجميل الوجه</span></div><div class="post-body"><h3>ما الهدف من الخضوع للعمليات والإجراءات التجميلية بالوجه؟</h3><p>أن تبدو أصغر وأكثر جاذبية، دون أن يلاحظ الآخرون أنك خضعت لإجراء تجميلي.</p><div class="post-meta"><span>12 ديسمبر 2022</span></div></div></div></a></article><article class="post rise" data-c="news" style="--d:1"><a class="card-link" href="https://dr-abdelkarim.com/%d8%af-%d8%b9%d8%a8%d8%af%d8%a7%d9%84%d9%83%d8%b1%d9%8a%d9%85-%d8%ae%d8%b6%d9%8a%d8%b1-%d8%b6%d9%8a%d9%81-%d8%a8%d8%b1%d9%86%d8%a7%d9%85%d8%ac-%d8%ac%d9%85%d8%a7%d9%84-%d8%b9%d9%84%d9%89-%d8%ac%d8%af/" target="_blank" rel="noopener"><div class="card">
+<div class="posts rail"><article class="post rise" data-c="face" style="--d:0"><a class="card-link" href="#article"><div class="card">
 <div class="cover"><svg class="arcs" viewBox="0 0 800 450" fill="none" aria-hidden="true" preserveAspectRatio="xMidYMid slice"><g stroke-width="1">
 <path class="draw" d="M80 820V330a220 220 0 0 1 440 0v490" stroke="#C9A35E" opacity=".6"/>
 <path class="draw" d="M130 820V340a170 170 0 0 1 340 0v480" stroke="rgba(255,255,255,.16)"/>
 <path class="draw" d="M180 820V350a120 120 0 0 1 240 0v470" stroke="rgba(255,255,255,.16)" opacity=".7"/>
-<path class="draw" d="M30 820V320a270 270 0 0 1 540 0v500" stroke="rgba(255,255,255,.16)" opacity=".5"/></g></svg><img data-img="mark-white.png" alt="" width="181" height="180" loading="lazy"><span class="cat">أخبار</span></div><div class="post-body"><h3>د. عبدالكريم خضير ضيف برنامج «جمال» على جدة إف إم</h3><p>حديث إذاعي عن أحدث تقنيات تجميل الوجه، وإجابات عن أسئلة شائعة في الطب والجراحة التجميلية.</p><div class="post-meta"><span>12 ديسمبر 2022</span></div></div></div></a></article></div></div></section>
+<path class="draw" d="M30 820V320a270 270 0 0 1 540 0v500" stroke="rgba(255,255,255,.16)" opacity=".5"/></g></svg><img data-img="ic-face-gold.png" alt="" width="192" height="192" loading="lazy"><span class="cat">تجميل الوجه</span></div><div class="post-body"><h3>جراحات تجميل الوجه: ما الخيارات ومتى تناسبك؟</h3><p>نظرة على شد الوجه والرقبة وتجميل الجفون والأنف، وما الذي يحدد الإجراء المناسب لكل حالة.</p><div class="post-meta"><span>قراءة 6 دقائق</span></div></div></div></a></article><article class="post rise" data-c="body" style="--d:1"><a class="card-link" href="#article"><div class="card">
+<div class="cover c-ivory"><svg class="arcs" viewBox="0 0 800 450" fill="none" aria-hidden="true" preserveAspectRatio="xMidYMid slice"><g stroke-width="1">
+<path class="draw" d="M80 820V330a220 220 0 0 1 440 0v490" stroke="#C9A35E" opacity=".6"/>
+<path class="draw" d="M130 820V340a170 170 0 0 1 340 0v480" stroke="rgba(11,46,85,.12)"/>
+<path class="draw" d="M180 820V350a120 120 0 0 1 240 0v470" stroke="rgba(11,46,85,.12)" opacity=".7"/>
+<path class="draw" d="M30 820V320a270 270 0 0 1 540 0v500" stroke="rgba(11,46,85,.12)" opacity=".5"/></g></svg><img data-img="ic-body-navy.png" alt="" width="192" height="192" loading="lazy"><span class="cat">نحت القوام</span></div><div class="post-body"><h3>شفط الدهون ونحت القوام: ما الفرق بينهما؟</h3><p>الفرق بين إزالة الدهون الموضعية وإعادة تشكيل القوام، ومن المرشح المناسب لكل منهما.</p><div class="post-meta"><span>قراءة 4 دقائق</span></div></div></div></a></article><article class="post rise" data-c="rec" style="--d:2"><a class="card-link" href="#article"><div class="card">
+<div class="cover c-tint"><svg class="arcs" viewBox="0 0 800 450" fill="none" aria-hidden="true" preserveAspectRatio="xMidYMid slice"><g stroke-width="1">
+<path class="draw" d="M80 820V330a220 220 0 0 1 440 0v490" stroke="#C9A35E" opacity=".6"/>
+<path class="draw" d="M130 820V340a170 170 0 0 1 340 0v480" stroke="rgba(11,46,85,.12)"/>
+<path class="draw" d="M180 820V350a120 120 0 0 1 240 0v470" stroke="rgba(11,46,85,.12)" opacity=".7"/>
+<path class="draw" d="M30 820V320a270 270 0 0 1 540 0v500" stroke="rgba(11,46,85,.12)" opacity=".5"/></g></svg><img data-img="ic-hand-navy.png" alt="" width="192" height="192" loading="lazy"><span class="cat">الترميم</span></div><div class="post-body"><h3>جراحات الترميم: ما دورها في تحسين الوظيفة والمظهر؟</h3><p>كيف تعيد جراحات اليد والحروق والجلد الحركة أولًا، ثم تحسّن المظهر.</p><div class="post-meta"><span>قراءة 5 دقائق</span></div></div></div></a></article></div></div></section>
 <section class="cta-sec"><div class="wrap"><div class="cta-band" data-moment>
 <svg class="deco" viewBox="0 0 600 800" fill="none" aria-hidden="true" preserveAspectRatio="xMidYMid slice"><g stroke-width="1">
 <path class="draw" d="M80 820V330a220 220 0 0 1 440 0v490" stroke="#C9A35E" opacity=".55"/>
@@ -1645,17 +1696,17 @@ form.leaving .form-body{opacity:0;transform:translateY(-8px)}
 <path class="draw" d="M80 820V330a220 220 0 0 1 440 0v490" stroke="#C9A35E" opacity=".6"/>
 <path class="draw" d="M130 820V340a170 170 0 0 1 340 0v480" stroke="rgba(255,255,255,.16)"/>
 <path class="draw" d="M180 820V350a120 120 0 0 1 240 0v470" stroke="rgba(255,255,255,.16)" opacity=".7"/>
-<path class="draw" d="M30 820V320a270 270 0 0 1 540 0v500" stroke="rgba(255,255,255,.16)" opacity=".5"/></g></svg><img data-img="ic-skin-gold.png" alt="" width="192" height="192" loading="lazy"><span class="cat">Aesthetic medicine</span></div><div class="post-body"><h3>Botox and filler: what is the difference, and how does the doctor choose?</h3><p>Both are injections, but they work in different ways and treat different things. Here is the difference, when each one fits, and when the doctor combines them.</p><div class="post-meta"><span>5 min read</span></div></div></div></a></article><article class="post rise" data-c="face" style="--d:1"><a class="card-link" href="https://dr-abdelkarim.com/%d9%85%d8%a7-%d9%87%d9%88-%d8%a7%d9%84%d9%87%d8%af%d9%81-%d9%85%d9%86-%d8%a7%d9%84%d8%ae%d8%b6%d9%88%d8%b9-%d9%84%d9%84%d8%b9%d9%85%d9%84%d9%8a%d8%a7%d8%aa-%d9%88%d8%a7%d9%84%d8%a5%d8%ac%d8%b1%d8%a7/" target="_blank" rel="noopener"><div class="card">
-<div class="cover c-ivory"><svg class="arcs" viewBox="0 0 800 450" fill="none" aria-hidden="true" preserveAspectRatio="xMidYMid slice"><g stroke-width="1">
-<path class="draw" d="M80 820V330a220 220 0 0 1 440 0v490" stroke="#C9A35E" opacity=".6"/>
-<path class="draw" d="M130 820V340a170 170 0 0 1 340 0v480" stroke="rgba(11,46,85,.12)"/>
-<path class="draw" d="M180 820V350a120 120 0 0 1 240 0v470" stroke="rgba(11,46,85,.12)" opacity=".7"/>
-<path class="draw" d="M30 820V320a270 270 0 0 1 540 0v500" stroke="rgba(11,46,85,.12)" opacity=".5"/></g></svg><img data-img="ic-face-navy.png" alt="" width="192" height="192" loading="lazy"><span class="cat">Face</span></div><div class="post-body"><h3>What is the goal of facial cosmetic procedures?</h3><p>To look younger and more attractive, without others noticing you have had a procedure.</p><div class="post-meta"><span>12 December 2022</span></div></div></div></a></article><article class="post rise" data-c="news" style="--d:2"><a class="card-link" href="https://dr-abdelkarim.com/%d8%af-%d8%b9%d8%a8%d8%af%d8%a7%d9%84%d9%83%d8%b1%d9%8a%d9%85-%d8%ae%d8%b6%d9%8a%d8%b1-%d8%b6%d9%8a%d9%81-%d8%a8%d8%b1%d9%86%d8%a7%d9%85%d8%ac-%d8%ac%d9%85%d8%a7%d9%84-%d8%b9%d9%84%d9%89-%d8%ac%d8%af/" target="_blank" rel="noopener"><div class="card">
+<path class="draw" d="M30 820V320a270 270 0 0 1 540 0v500" stroke="rgba(255,255,255,.16)" opacity=".5"/></g></svg><img data-img="ic-skin-gold.png" alt="" width="192" height="192" loading="lazy"><span class="cat">Aesthetic medicine</span></div><div class="post-body"><h3>Botox and filler: what is the difference, and how does the doctor choose?</h3><p>Both are injections, but they work in different ways and treat different things. Here is the difference, when each one fits, and when the doctor combines them.</p><div class="post-meta"><span>5 min read</span></div></div></div></a></article><article class="post rise" data-c="face" style="--d:1"><a class="card-link" href="#en-article"><div class="card">
 <div class="cover"><svg class="arcs" viewBox="0 0 800 450" fill="none" aria-hidden="true" preserveAspectRatio="xMidYMid slice"><g stroke-width="1">
 <path class="draw" d="M80 820V330a220 220 0 0 1 440 0v490" stroke="#C9A35E" opacity=".6"/>
 <path class="draw" d="M130 820V340a170 170 0 0 1 340 0v480" stroke="rgba(255,255,255,.16)"/>
 <path class="draw" d="M180 820V350a120 120 0 0 1 240 0v470" stroke="rgba(255,255,255,.16)" opacity=".7"/>
-<path class="draw" d="M30 820V320a270 270 0 0 1 540 0v500" stroke="rgba(255,255,255,.16)" opacity=".5"/></g></svg><img data-img="mark-white.png" alt="" width="181" height="180" loading="lazy"><span class="cat">News</span></div><div class="post-body"><h3>Dr. Abdelkarim Khedhair on Jeddah FM's "Jamal" programme</h3><p>A radio conversation on modern facial techniques, with answers to common questions about cosmetic medicine and surgery.</p><div class="post-meta"><span>12 December 2022</span></div></div></div></a></article></div>
+<path class="draw" d="M30 820V320a270 270 0 0 1 540 0v500" stroke="rgba(255,255,255,.16)" opacity=".5"/></g></svg><img data-img="ic-face-gold.png" alt="" width="192" height="192" loading="lazy"><span class="cat">Face</span></div><div class="post-body"><h3>Facial surgery: what are the options, and when do they suit you?</h3><p>A look at face and neck lifts, eyelid surgery and rhinoplasty, and what decides the right procedure for each case.</p><div class="post-meta"><span>6 min read</span></div></div></div></a></article><article class="post rise" data-c="body" style="--d:2"><a class="card-link" href="#en-article"><div class="card">
+<div class="cover c-ivory"><svg class="arcs" viewBox="0 0 800 450" fill="none" aria-hidden="true" preserveAspectRatio="xMidYMid slice"><g stroke-width="1">
+<path class="draw" d="M80 820V330a220 220 0 0 1 440 0v490" stroke="#C9A35E" opacity=".6"/>
+<path class="draw" d="M130 820V340a170 170 0 0 1 340 0v480" stroke="rgba(11,46,85,.12)"/>
+<path class="draw" d="M180 820V350a120 120 0 0 1 240 0v470" stroke="rgba(11,46,85,.12)" opacity=".7"/>
+<path class="draw" d="M30 820V320a270 270 0 0 1 540 0v500" stroke="rgba(11,46,85,.12)" opacity=".5"/></g></svg><img data-img="ic-body-navy.png" alt="" width="192" height="192" loading="lazy"><span class="cat">Body</span></div><div class="post-body"><h3>Liposuction vs body contouring: what is the difference?</h3><p>How removing stubborn fat differs from reshaping the body, and who each one suits.</p><div class="post-meta"><span>4 min read</span></div></div></div></a></article></div>
 </div></section>
 <section class="cta-sec"><div class="wrap"><div class="cta-band" data-moment>
 <svg class="deco" viewBox="0 0 600 800" fill="none" aria-hidden="true" preserveAspectRatio="xMidYMid slice"><g stroke-width="1">
@@ -2008,28 +2059,13 @@ form.leaving .form-body{opacity:0;transform:translateY(-8px)}
 <p class="lead">Clear information to help you understand your options before the consultation.</p>
 </div></section>
 <section class="sec sec-list"><div class="wrap"><h2 class="vh">All articles</h2>
-<input class="f-in f-all" type="radio" name="en-articles-f" id="en-articles-f-all" checked><input class="f-in f-face" type="radio" name="en-articles-f" id="en-articles-f-face"><input class="f-in f-med" type="radio" name="en-articles-f" id="en-articles-f-med"><input class="f-in f-news" type="radio" name="en-articles-f" id="en-articles-f-news">
-<div class="filters" role="group" aria-label="Filter by category"><label class="l-all" for="en-articles-f-all">All</label><label class="l-face" for="en-articles-f-face">Face</label><label class="l-med" for="en-articles-f-med">Aesthetic medicine</label><label class="l-news" for="en-articles-f-news">News</label></div>
 <div class="feat-wrap" data-c="med"><a class="card-link" href="#en-article"><div class="card feat"><div class="cover"><svg class="arcs" viewBox="0 0 800 450" fill="none" aria-hidden="true" preserveAspectRatio="xMidYMid slice"><g stroke-width="1">
 <path class="draw" d="M80 820V330a220 220 0 0 1 440 0v490" stroke="#C9A35E" opacity=".6"/>
 <path class="draw" d="M130 820V340a170 170 0 0 1 340 0v480" stroke="rgba(255,255,255,.16)"/>
 <path class="draw" d="M180 820V350a120 120 0 0 1 240 0v470" stroke="rgba(255,255,255,.16)" opacity=".7"/>
 <path class="draw" d="M30 820V320a270 270 0 0 1 540 0v500" stroke="rgba(255,255,255,.16)" opacity=".5"/></g></svg><img data-img="ic-skin-gold.png" alt="" width="192" height="192" loading="lazy"><span class="cat">Aesthetic medicine</span></div>
 <div class="post-body"><span class="badge">Featured</span><h3>Botox and filler: what is the difference, and how does the doctor choose?</h3><p>Both are injections, but they work in different ways and treat different things. Here is the difference, when each one fits, and when the doctor combines them.</p><div class="post-meta"><span>5 min read</span></div><span class="more">Read the article <svg class="flip" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div></div></a></div>
-<div class="posts two" id="en-articles-list"><article class="post rise" data-c="face" style="--d:0"><a class="card-link" href="https://dr-abdelkarim.com/%d9%85%d8%a7-%d9%87%d9%88-%d8%a7%d9%84%d9%87%d8%af%d9%81-%d9%85%d9%86-%d8%a7%d9%84%d8%ae%d8%b6%d9%88%d8%b9-%d9%84%d9%84%d8%b9%d9%85%d9%84%d9%8a%d8%a7%d8%aa-%d9%88%d8%a7%d9%84%d8%a5%d8%ac%d8%b1%d8%a7/" target="_blank" rel="noopener"><div class="card">
-<div class="cover c-ivory"><svg class="arcs" viewBox="0 0 800 450" fill="none" aria-hidden="true" preserveAspectRatio="xMidYMid slice"><g stroke-width="1">
-<path class="draw" d="M80 820V330a220 220 0 0 1 440 0v490" stroke="#C9A35E" opacity=".6"/>
-<path class="draw" d="M130 820V340a170 170 0 0 1 340 0v480" stroke="rgba(11,46,85,.12)"/>
-<path class="draw" d="M180 820V350a120 120 0 0 1 240 0v470" stroke="rgba(11,46,85,.12)" opacity=".7"/>
-<path class="draw" d="M30 820V320a270 270 0 0 1 540 0v500" stroke="rgba(11,46,85,.12)" opacity=".5"/></g></svg><img data-img="ic-face-navy.png" alt="" width="192" height="192" loading="lazy"><span class="cat">Face</span></div><div class="post-body"><h3>What is the goal of facial cosmetic procedures?</h3><p>To look younger and more attractive, without others noticing you have had a procedure.</p><div class="post-meta"><span>12 December 2022</span></div></div></div></a></article><article class="post rise" data-c="news" style="--d:1"><a class="card-link" href="https://dr-abdelkarim.com/%d8%af-%d8%b9%d8%a8%d8%af%d8%a7%d9%84%d9%83%d8%b1%d9%8a%d9%85-%d8%ae%d8%b6%d9%8a%d8%b1-%d8%b6%d9%8a%d9%81-%d8%a8%d8%b1%d9%86%d8%a7%d9%85%d8%ac-%d8%ac%d9%85%d8%a7%d9%84-%d8%b9%d9%84%d9%89-%d8%ac%d8%af/" target="_blank" rel="noopener"><div class="card">
-<div class="cover"><svg class="arcs" viewBox="0 0 800 450" fill="none" aria-hidden="true" preserveAspectRatio="xMidYMid slice"><g stroke-width="1">
-<path class="draw" d="M80 820V330a220 220 0 0 1 440 0v490" stroke="#C9A35E" opacity=".6"/>
-<path class="draw" d="M130 820V340a170 170 0 0 1 340 0v480" stroke="rgba(255,255,255,.16)"/>
-<path class="draw" d="M180 820V350a120 120 0 0 1 240 0v470" stroke="rgba(255,255,255,.16)" opacity=".7"/>
-<path class="draw" d="M30 820V320a270 270 0 0 1 540 0v500" stroke="rgba(255,255,255,.16)" opacity=".5"/></g></svg><img data-img="mark-white.png" alt="" width="181" height="180" loading="lazy"><span class="cat">News</span></div><div class="post-body"><h3>Dr. Abdelkarim Khedhair on Jeddah FM's "Jamal" programme</h3><p>A radio conversation on modern facial techniques, with answers to common questions about cosmetic medicine and surgery.</p><div class="post-meta"><span>12 December 2022</span></div></div></div></a></article></div>
-<button type="button" class="btn btn-line posts-more" aria-controls="en-articles-list">View more <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
-</div></section>
-<section class="cta-sec"><div class="wrap"><div class="cta-band" data-moment>
+<div class="cta-band list-cta" data-moment>
 <svg class="deco" viewBox="0 0 600 800" fill="none" aria-hidden="true" preserveAspectRatio="xMidYMid slice"><g stroke-width="1">
 <path class="draw" d="M80 820V330a220 220 0 0 1 440 0v490" stroke="#C9A35E" opacity=".55"/>
 <path class="draw" d="M130 820V340a170 170 0 0 1 340 0v480" stroke="rgba(255,255,255,.18)"/>
@@ -2038,7 +2074,27 @@ form.leaving .form-body{opacity:0;transform:translateY(-8px)}
 <div><span class="eyebrow">The first step</span><h2 class="h2">Have a question about your case?</h2><p>Articles are general information. For advice on your own case, book a consultation with Dr. Abdelkarim Khedhair.</p></div>
 <div class="acts"><a class="btn btn-gold btn-lg" href="#en-contact-book">Book a consultation <svg class="flip" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
 <a class="btn btn-ghost btn-wa" href="https://wa.me/966535959578" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path fill="currentColor" stroke="none" d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.1-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.5-2.4-1.5-.9-.8-1.5-1.7-1.6-2-.2-.3 0-.5.1-.6l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 2 3.1 4.9 4.3.7.3 1.2.5 1.7.6.7.2 1.3.2 1.8.1.6-.1 1.7-.7 1.9-1.4.2-.7.2-1.2.2-1.4-.1-.1-.3-.2-.6-.3zM12 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4A9.8 9.8 0 1 1 12 21.8zm8.4-18.2A11.8 11.8 0 0 0 1.7 17.9L0 24l6.3-1.7a11.8 11.8 0 0 0 5.7 1.4c6.5 0 11.8-5.3 11.8-11.8 0-3.2-1.2-6.1-3.4-8.3z"/></svg> WhatsApp the coordinator</a></div>
-</div></div></section>
+</div>
+<input class="f-in f-all" type="radio" name="en-articles-f" id="en-articles-f-all" checked><input class="f-in f-face" type="radio" name="en-articles-f" id="en-articles-f-face"><input class="f-in f-body" type="radio" name="en-articles-f" id="en-articles-f-body"><input class="f-in f-med" type="radio" name="en-articles-f" id="en-articles-f-med"><input class="f-in f-rec" type="radio" name="en-articles-f" id="en-articles-f-rec"><input class="f-in f-news" type="radio" name="en-articles-f" id="en-articles-f-news">
+<div class="filters" role="group" aria-label="Filter by category"><label class="l-all" for="en-articles-f-all">All</label><label class="l-face" for="en-articles-f-face">Face</label><label class="l-body" for="en-articles-f-body">Body</label><label class="l-med" for="en-articles-f-med">Aesthetic medicine</label><label class="l-rec" for="en-articles-f-rec">Reconstruction</label><label class="l-news" for="en-articles-f-news">News</label></div>
+<div class="posts" id="en-articles-list"><article class="post rise" data-c="face" style="--d:0"><a class="card-link" href="#en-article"><div class="card">
+<div class="cover"><svg class="arcs" viewBox="0 0 800 450" fill="none" aria-hidden="true" preserveAspectRatio="xMidYMid slice"><g stroke-width="1">
+<path class="draw" d="M80 820V330a220 220 0 0 1 440 0v490" stroke="#C9A35E" opacity=".6"/>
+<path class="draw" d="M130 820V340a170 170 0 0 1 340 0v480" stroke="rgba(255,255,255,.16)"/>
+<path class="draw" d="M180 820V350a120 120 0 0 1 240 0v470" stroke="rgba(255,255,255,.16)" opacity=".7"/>
+<path class="draw" d="M30 820V320a270 270 0 0 1 540 0v500" stroke="rgba(255,255,255,.16)" opacity=".5"/></g></svg><img data-img="ic-face-gold.png" alt="" width="192" height="192" loading="lazy"><span class="cat">Face</span></div><div class="post-body"><h3>Facial surgery: what are the options, and when do they suit you?</h3><p>A look at face and neck lifts, eyelid surgery and rhinoplasty, and what decides the right procedure for each case.</p><div class="post-meta"><span>6 min read</span></div></div></div></a></article><article class="post rise" data-c="body" style="--d:1"><a class="card-link" href="#en-article"><div class="card">
+<div class="cover c-ivory"><svg class="arcs" viewBox="0 0 800 450" fill="none" aria-hidden="true" preserveAspectRatio="xMidYMid slice"><g stroke-width="1">
+<path class="draw" d="M80 820V330a220 220 0 0 1 440 0v490" stroke="#C9A35E" opacity=".6"/>
+<path class="draw" d="M130 820V340a170 170 0 0 1 340 0v480" stroke="rgba(11,46,85,.12)"/>
+<path class="draw" d="M180 820V350a120 120 0 0 1 240 0v470" stroke="rgba(11,46,85,.12)" opacity=".7"/>
+<path class="draw" d="M30 820V320a270 270 0 0 1 540 0v500" stroke="rgba(11,46,85,.12)" opacity=".5"/></g></svg><img data-img="ic-body-navy.png" alt="" width="192" height="192" loading="lazy"><span class="cat">Body</span></div><div class="post-body"><h3>Liposuction vs body contouring: what is the difference?</h3><p>How removing stubborn fat differs from reshaping the body, and who each one suits.</p><div class="post-meta"><span>4 min read</span></div></div></div></a></article><article class="post rise" data-c="rec" style="--d:2"><a class="card-link" href="#en-article"><div class="card">
+<div class="cover c-tint"><svg class="arcs" viewBox="0 0 800 450" fill="none" aria-hidden="true" preserveAspectRatio="xMidYMid slice"><g stroke-width="1">
+<path class="draw" d="M80 820V330a220 220 0 0 1 440 0v490" stroke="#C9A35E" opacity=".6"/>
+<path class="draw" d="M130 820V340a170 170 0 0 1 340 0v480" stroke="rgba(11,46,85,.12)"/>
+<path class="draw" d="M180 820V350a120 120 0 0 1 240 0v470" stroke="rgba(11,46,85,.12)" opacity=".7"/>
+<path class="draw" d="M30 820V320a270 270 0 0 1 540 0v500" stroke="rgba(11,46,85,.12)" opacity=".5"/></g></svg><img data-img="ic-hand-navy.png" alt="" width="192" height="192" loading="lazy"><span class="cat">Reconstruction</span></div><div class="post-body"><h3>Reconstructive surgery: how it restores function and appearance</h3><p>How hand, burn and skin surgery restores movement first, then improves appearance.</p><div class="post-meta"><span>5 min read</span></div></div></div></a></article></div>
+<button type="button" class="btn btn-line posts-more" aria-controls="en-articles-list">View more <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+</div></section>
 </main>
 <footer class="ftr"><div class="wrap">
 <div class="ftr-grid">
@@ -2123,17 +2179,22 @@ form.leaving .form-body{opacity:0;transform:translateY(-8px)}
 <a class="btn btn-gold" href="#en-contact-book">Book a consultation</a></div></aside>
 </div></section>
 <section class="sec sec-ivory"><div class="wrap"><div class="split-head"><h2 class="h2">Related articles</h2><a class="more" href="#en-articles">All articles <svg class="flip" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
-<div class="posts two rail"><article class="post rise" data-c="face" style="--d:0"><a class="card-link" href="https://dr-abdelkarim.com/%d9%85%d8%a7-%d9%87%d9%88-%d8%a7%d9%84%d9%87%d8%af%d9%81-%d9%85%d9%86-%d8%a7%d9%84%d8%ae%d8%b6%d9%88%d8%b9-%d9%84%d9%84%d8%b9%d9%85%d9%84%d9%8a%d8%a7%d8%aa-%d9%88%d8%a7%d9%84%d8%a5%d8%ac%d8%b1%d8%a7/" target="_blank" rel="noopener"><div class="card">
-<div class="cover c-ivory"><svg class="arcs" viewBox="0 0 800 450" fill="none" aria-hidden="true" preserveAspectRatio="xMidYMid slice"><g stroke-width="1">
-<path class="draw" d="M80 820V330a220 220 0 0 1 440 0v490" stroke="#C9A35E" opacity=".6"/>
-<path class="draw" d="M130 820V340a170 170 0 0 1 340 0v480" stroke="rgba(11,46,85,.12)"/>
-<path class="draw" d="M180 820V350a120 120 0 0 1 240 0v470" stroke="rgba(11,46,85,.12)" opacity=".7"/>
-<path class="draw" d="M30 820V320a270 270 0 0 1 540 0v500" stroke="rgba(11,46,85,.12)" opacity=".5"/></g></svg><img data-img="ic-face-navy.png" alt="" width="192" height="192" loading="lazy"><span class="cat">Face</span></div><div class="post-body"><h3>What is the goal of facial cosmetic procedures?</h3><p>To look younger and more attractive, without others noticing you have had a procedure.</p><div class="post-meta"><span>12 December 2022</span></div></div></div></a></article><article class="post rise" data-c="news" style="--d:1"><a class="card-link" href="https://dr-abdelkarim.com/%d8%af-%d8%b9%d8%a8%d8%af%d8%a7%d9%84%d9%83%d8%b1%d9%8a%d9%85-%d8%ae%d8%b6%d9%8a%d8%b1-%d8%b6%d9%8a%d9%81-%d8%a8%d8%b1%d9%86%d8%a7%d9%85%d8%ac-%d8%ac%d9%85%d8%a7%d9%84-%d8%b9%d9%84%d9%89-%d8%ac%d8%af/" target="_blank" rel="noopener"><div class="card">
+<div class="posts rail"><article class="post rise" data-c="face" style="--d:0"><a class="card-link" href="#en-article"><div class="card">
 <div class="cover"><svg class="arcs" viewBox="0 0 800 450" fill="none" aria-hidden="true" preserveAspectRatio="xMidYMid slice"><g stroke-width="1">
 <path class="draw" d="M80 820V330a220 220 0 0 1 440 0v490" stroke="#C9A35E" opacity=".6"/>
 <path class="draw" d="M130 820V340a170 170 0 0 1 340 0v480" stroke="rgba(255,255,255,.16)"/>
 <path class="draw" d="M180 820V350a120 120 0 0 1 240 0v470" stroke="rgba(255,255,255,.16)" opacity=".7"/>
-<path class="draw" d="M30 820V320a270 270 0 0 1 540 0v500" stroke="rgba(255,255,255,.16)" opacity=".5"/></g></svg><img data-img="mark-white.png" alt="" width="181" height="180" loading="lazy"><span class="cat">News</span></div><div class="post-body"><h3>Dr. Abdelkarim Khedhair on Jeddah FM's "Jamal" programme</h3><p>A radio conversation on modern facial techniques, with answers to common questions about cosmetic medicine and surgery.</p><div class="post-meta"><span>12 December 2022</span></div></div></div></a></article></div></div></section>
+<path class="draw" d="M30 820V320a270 270 0 0 1 540 0v500" stroke="rgba(255,255,255,.16)" opacity=".5"/></g></svg><img data-img="ic-face-gold.png" alt="" width="192" height="192" loading="lazy"><span class="cat">Face</span></div><div class="post-body"><h3>Facial surgery: what are the options, and when do they suit you?</h3><p>A look at face and neck lifts, eyelid surgery and rhinoplasty, and what decides the right procedure for each case.</p><div class="post-meta"><span>6 min read</span></div></div></div></a></article><article class="post rise" data-c="body" style="--d:1"><a class="card-link" href="#en-article"><div class="card">
+<div class="cover c-ivory"><svg class="arcs" viewBox="0 0 800 450" fill="none" aria-hidden="true" preserveAspectRatio="xMidYMid slice"><g stroke-width="1">
+<path class="draw" d="M80 820V330a220 220 0 0 1 440 0v490" stroke="#C9A35E" opacity=".6"/>
+<path class="draw" d="M130 820V340a170 170 0 0 1 340 0v480" stroke="rgba(11,46,85,.12)"/>
+<path class="draw" d="M180 820V350a120 120 0 0 1 240 0v470" stroke="rgba(11,46,85,.12)" opacity=".7"/>
+<path class="draw" d="M30 820V320a270 270 0 0 1 540 0v500" stroke="rgba(11,46,85,.12)" opacity=".5"/></g></svg><img data-img="ic-body-navy.png" alt="" width="192" height="192" loading="lazy"><span class="cat">Body</span></div><div class="post-body"><h3>Liposuction vs body contouring: what is the difference?</h3><p>How removing stubborn fat differs from reshaping the body, and who each one suits.</p><div class="post-meta"><span>4 min read</span></div></div></div></a></article><article class="post rise" data-c="rec" style="--d:2"><a class="card-link" href="#en-article"><div class="card">
+<div class="cover c-tint"><svg class="arcs" viewBox="0 0 800 450" fill="none" aria-hidden="true" preserveAspectRatio="xMidYMid slice"><g stroke-width="1">
+<path class="draw" d="M80 820V330a220 220 0 0 1 440 0v490" stroke="#C9A35E" opacity=".6"/>
+<path class="draw" d="M130 820V340a170 170 0 0 1 340 0v480" stroke="rgba(11,46,85,.12)"/>
+<path class="draw" d="M180 820V350a120 120 0 0 1 240 0v470" stroke="rgba(11,46,85,.12)" opacity=".7"/>
+<path class="draw" d="M30 820V320a270 270 0 0 1 540 0v500" stroke="rgba(11,46,85,.12)" opacity=".5"/></g></svg><img data-img="ic-hand-navy.png" alt="" width="192" height="192" loading="lazy"><span class="cat">Reconstruction</span></div><div class="post-body"><h3>Reconstructive surgery: how it restores function and appearance</h3><p>How hand, burn and skin surgery restores movement first, then improves appearance.</p><div class="post-meta"><span>5 min read</span></div></div></div></a></article></div></div></section>
 <section class="cta-sec"><div class="wrap"><div class="cta-band" data-moment>
 <svg class="deco" viewBox="0 0 600 800" fill="none" aria-hidden="true" preserveAspectRatio="xMidYMid slice"><g stroke-width="1">
 <path class="draw" d="M80 820V330a220 220 0 0 1 440 0v490" stroke="#C9A35E" opacity=".55"/>
@@ -2431,6 +2492,33 @@ form.leaving .form-body{opacity:0;transform:translateY(-8px)}
       if(best !== cur){ btns[cur].setAttribute('aria-current', 'false'); btns[best].setAttribute('aria-current', 'true'); cur = best; }
     }
     rail.addEventListener('scroll', function(){ if(!ticking){ ticking = true; requestAnimationFrame(update); } }, {passive: true});
+  });
+
+  // articles filters: only categories that have articles; no bar when there's just one
+  document.querySelectorAll('.sec-list').forEach(function(sec){
+    var bar = sec.querySelector('.filters'); if(!bar) return;
+    var items = [].slice.call(sec.querySelectorAll('.posts .post[data-c]'));
+    var cats = 0;
+    [].slice.call(bar.querySelectorAll('label')).forEach(function(l){
+      var c = (l.className.match(/(?:^|\s)l-(\w+)/) || [])[1];
+      if(!c || c === 'all') return;
+      var n = items.filter(function(it){ return it.getAttribute('data-c') === c; }).length;
+      l.hidden = !n; if(n) cats++;
+    });
+    bar.hidden = cats < 2;
+    var grid = sec.querySelector('.posts');
+    // a tapped chip checks its radio without the browser scrolling to it; the change handler below decides the scroll
+    bar.addEventListener('click', function(e){
+      var l = e.target.closest('label'), r = l && document.getElementById(l.htmlFor);
+      if(!r) return;
+      e.preventDefault();
+      if(!r.checked){ r.checked = true; r.dispatchEvent(new Event('change', {bubbles: true})); }
+      r.focus({preventScroll: true});
+    });
+    sec.querySelectorAll('.f-in').forEach(function(r){ r.addEventListener('change', function(){
+      var top = grid.getBoundingClientRect().top + scrollY - (80 + bar.offsetHeight + 24);
+      if(scrollY > top) scrollTo({top: top, behavior: RM ? 'auto' : 'smooth'});
+    }); });
   });
 
   // articles list on phones: 5 cards, then "View more"
